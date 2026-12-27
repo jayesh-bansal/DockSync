@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+*.tsbuildinfo
+
+# Environment secrets
+.env
+.env.local
+.env.*.local
+!*.env.example
+
+# Uploaded runtime files
+server/uploads/*
+!server/uploads/.gitkeep
+
+# OS & logs
+.DS_Store
+*.log
+npm-debug.log*

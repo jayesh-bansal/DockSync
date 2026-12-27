@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="dsGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="52%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="dsShine" x1="8" y1="4" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#dsGrad)"/>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#dsShine)"/>
+  <!-- Stylized warehouse roof & dock frame -->
+  <path d="M14 26L32 14L50 26V47C50 48.6569 48.6569 50 47 50H17C15.3431 50 14 48.6569 14 47V26Z" stroke="white" stroke-width="3.2" stroke-linejoin="round"/>
+  <!-- Sync dock bay arrows -->
+  <path d="M22 33H39M39 33L34.5 28.5M39 33L34.5 37.5" stroke="white" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M42 42H25M25 42L29.5 37.5M25 42L29.5 46.5" stroke="#D1FAE5" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
